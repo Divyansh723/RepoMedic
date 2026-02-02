@@ -1,0 +1,5 @@
+FAILED tests/test_app.py::test_requests - requests.exceptions.ConnectionError
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+flask 2.0.1 requires Werkzeug>=2.0, but you have werkzeug 1.0.1 which is incompatible.
+pandas 1.5.0 requires numpy>=1.20.0, but you have numpy 1.19.5 which is incompatible.
+FAILED tests/test_utils.py::test_json_parsing - AttributeError: module 'json' has no attribute 'loads'
